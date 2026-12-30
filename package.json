@@ -15,11 +15,21 @@
   "license": "MIT",
   "dependencies": {
     "bluebird": "3.5.1",
-    "browser-sync": "^2.23.6",
     "dotenv": "^5.0.1",
-    "forever": "^0.15.3",
-    "lodash": "^4.17.5",
-    "npm": "^5.7.1",
+    "forever": "^4.0.3",
+    "lodash": "^4.18.1",
     "twitter": "1.7.1"
+  },
+  "overrides": {
+    "forever": {
+      "chokidar": "^3.6.0",
+      "minimist": "^1.2.8",
+      "nconf": "^0.11.4"
+    },
+    "twitter": {
+      "form-data": "^2.5.6",
+      "qs": "^6.16.1",
+      "tough-cookie": "^4.1.3"
+    }
   }
 }

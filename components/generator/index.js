@@ -211,7 +211,7 @@ module.exports = {
                 .replace(/https:\/\/www.groupon.com\S*/, '') // No Groupons, either!
                 .replace(/https:\/\/media.discordapp.net\S*/, '') // No Groupons, either!
                 .replace(/https:\/\/photos.app.goo.gl\/\S*/, '') // No google photos!
-                .replace(/https:\/\/cdn.discordapp.com\S*/), // remove discord links
+                .replace(/https:\/\/cdn.discordapp.com\S*/, '' ) // remove discord links
                 .replace(/QoTDâ€™s/, 'QoTDs');
             // .replace(/(\))/g, '') // Hopefully remove parentheses found at end of a word, but not in emojis
             // .replace(/(\()/g, '') // Hopefully remove parentheses found at the beginning of a word, but not in emojis
